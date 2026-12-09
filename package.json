@@ -1,0 +1,30 @@
+{
+  "name": "github-mcp-server",
+  "version": "1.0.0",
+  "description": "Read-only GitHub REST API MCP server",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "test": "npm run build && node --test dist/test/github-api.test.js",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/index.js",
+    "lint": "eslint src test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
